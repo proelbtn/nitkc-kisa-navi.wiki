@@ -1,3 +1,3 @@
-# ToC
+# 目次
 
 - [specification](./specification)
