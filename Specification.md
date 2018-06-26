@@ -1,1 +1,1 @@
-# Specification
+fill out the detail specification as soon as possible.
